@@ -1,7 +1,7 @@
 # Tiny Christmas: The Secret Garden
 
 A 3D Christmas adventure about a girl who is bitten by a frost-fly and shrinks to bug size in her snowy garden. Buy gear with USDC on Arc Testnet, and visit the Gift Plaza where live USDC transfers fly between elves as presents.
-
+Play: https://silver-tiramisu-a01af4.netlify.app
 Built with [Arc Studio](https://studio.arc.io)
 
 ## What you can do
